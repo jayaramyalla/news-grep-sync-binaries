@@ -1,0 +1,28 @@
+{
+  "channel": "stable",
+  "version": "0.1.0",
+  "release_tag": "v0.1.0",
+  "published_at": "2026-12-30T22:14:18Z",
+  "platforms": {
+    "linux_amd64": {
+      "url": "https://github.com/jayaramyalla/news-grep-sync-binaries/releases/download/v0.1.0/news_grep_sync_worker_linux_amd64",
+      "sha256": "df78e753fc78aa129c5265f16ab07a687ac0d9f3f1c9caee382bcae7e3940486"
+    },
+    "linux_arm64": {
+      "url": "https://github.com/jayaramyalla/news-grep-sync-binaries/releases/download/v0.1.0/news_grep_sync_worker_linux_arm64",
+      "sha256": "6c56316d10610bde86ccb49c5ed84a9f041c3ea19abd571a8f134990a59bebb4"
+    },
+    "darwin_amd64": {
+      "url": "https://github.com/jayaramyalla/news-grep-sync-binaries/releases/download/v0.1.0/news_grep_sync_worker_darwin_amd64",
+      "sha256": "196c317108c160ea98dfcac90e2ff6525079665b7d0a5ebc39071182ee5eef91"
+    },
+    "darwin_arm64": {
+      "url": "https://github.com/jayaramyalla/news-grep-sync-binaries/releases/download/v0.1.0/news_grep_sync_worker_darwin_arm64",
+      "sha256": "fc3ac5df57afb7cb4392527ead223bb26e44a12761ad5e8836be9243e3ea5d2f"
+    },
+    "windows_amd64": {
+      "url": "https://github.com/jayaramyalla/news-grep-sync-binaries/releases/download/v0.1.0/news_grep_sync_worker_windows_amd64.exe",
+      "sha256": "ba647d9c37c123c29f6b8cad2cfec8b11da3193c1fd80a0d039dc89264104eda"
+    }
+  }
+}
